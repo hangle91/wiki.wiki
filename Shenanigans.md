@@ -1,2 +1,1 @@
-
-These are all applications that are suitable for operators, generating income for them and since they are reconnected through operations.Let's develop it together by giving the best community experience.It's really helpful for everyone.
+These are all suitable apps for athletes, generating income for them and because they are reconnected through activities..Let's develop it together by giving the best community experience.It's really helpful for everyone.
